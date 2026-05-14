@@ -1,4 +1,4 @@
-# Conditional BI-DCGAN on CIFAR-10
+# Conditional BI-DCGAN
 
 This project extends Bayesian Inference Deep Convolutional GANs (BI-DCGAN) from unconditional image generation to class-conditioned image generation on CIFAR-10. The notebook compares a conditional BI-DCGAN against a regular Conditional GAN (CGAN) baseline and evaluates both models with qualitative and quantitative metrics.
 
