@@ -85,6 +85,3 @@ The notebook installs or uses:
 3. Run the notebook cells in order.
 4. The notebook will download CIFAR-10 automatically into `./data`.
 
-## Suggested Repository Description
-
-`Conditional BI-DCGAN on CIFAR-10 with Bayesian convolutional layers, CGAN baseline comparison, and diversity plus conditional accuracy evaluation.`
